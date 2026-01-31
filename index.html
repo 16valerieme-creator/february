@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌸 February Magic 🌸</title>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      overflow: hidden;
+      background: linear-gradient(to top, #fff0f5, #ffe6f0);
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .card {
+      position: relative;
+      z-index: 10;
+      background: rgba(255,255,255,0.85);
+      padding: 30px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #d63384;
+      font-size: 2rem;
+      margin: 0;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 22px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 25px;
+      background: #ff5fa2;
+      color: white;
+      cursor: pointer;
+    }
+
+    .bird {
+      position: absolute;
+      width: 50px;
+      animation: fly 15s linear infinite;
+    }
+
+    @keyframes fly {
+      0% { left: -60px; top: 10%; transform: rotate(0deg);}
+      50% { top: 50%; transform: rotate(10deg);}
+      100% { left: 100%; top: 20%; transform: rotate(-10deg);}
+    }
+
+    canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background music -->
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_29f47f7d6d.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Center card -->
+  <div class="card">
+    <h1>
+      February 🌸<br>
+      Happy new month<br>
+      New day, fresh start<br>
+      Stay loved, stay blessed, stay pretty 💕
+    </h1>
+    <button onclick="startMagic()">Tap for magic ✨🎶</button>
+  </div>
+
+  <!-- Birds as SVGs -->
+  <svg class="bird" style="animation-delay:0s;" viewBox="0 0 64 64">
+    <path fill="#ff69b4" d="M32 0c-8 8-16 12-32 32s8 32 32 32 32-8 32-32S40 8 32 0z"/>
+  </svg>
+  <svg class="bird" style="animation-delay:
